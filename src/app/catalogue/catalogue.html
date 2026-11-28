@@ -1,0 +1,4 @@
+<h2>Catalogue</h2>
+@for (p of produits; track p.id) {
+  <app-produit [produit]="p" (ajouter)="onAjouter($event)" />
+}
